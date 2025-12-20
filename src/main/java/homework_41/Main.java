@@ -24,7 +24,7 @@ public class Main {
         }
 
         // 2. Знаходимо студента з найвищою оцінкою
-        Student bestStudent = students.getFirst();
+        Student bestStudent = students.get(0);
         for (Student s : students) {
             if (s.getGrade() > bestStudent.getGrade()) {
                 bestStudent = s;
@@ -73,4 +73,3 @@ public class Main {
         }
     }
 }
-
